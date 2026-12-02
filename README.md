@@ -1,6 +1,6 @@
 # A Modular NLU-Solr Architecture with Dynamic GIS Visual Synchronization for Conversational Spatial Search
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.txt)
 [![Python: 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
 [![SoftwareX](https://img.shields.io/badge/Elsevier-SoftwareX-orange.svg)](https://www.sciencedirect.com/journal/softwarex)
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/gicap-ubu/nlu-solr-gis)
@@ -233,7 +233,7 @@ nlu-solr-gis/
 │       ├── favicon.ico                 # App icon
 │       └── index.html                  # Reactive Leaflet GIS UI with Live Filter Studio
 ├── .gitignore                          # Git exclude rules
-├── LICENSE                             # MIT Open-Source License
+├── LICENSE.txt                         # MIT Open-Source License
 ├── README.md                           # Main documentation & quickstart
 ├── run_app.py                          # Root standalone launcher for CRMs WebApp (Port 8080)
 ├── run_demo.sh                         # 1-Click shell launcher for CRMs WebApp
@@ -273,7 +273,7 @@ The package in [`template/`](template/) allows reviewers to evaluate the framewo
 
 ## 📄 License
 
-This software is released under the **MIT License**. See [`LICENSE`](LICENSE) for complete details.
+This software is released under the **MIT License**. See [`LICENSE.txt`](LICENSE.txt) for complete details.
 
 ---
 
